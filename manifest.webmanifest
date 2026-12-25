@@ -1,0 +1,15 @@
+{
+  "name": "Rekod PDCA Sekolah - SJK(C) Chung San",
+  "short_name": "Rekod PDCA",
+  "description": "Pemantauan, penilaian keberkesanan dan tindakan susulan aktiviti sekolah.",
+  "lang": "ms",
+  "start_url": "./?role=peserta",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2f7f9",
+  "theme_color": "#164e63",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
